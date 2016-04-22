@@ -1,0 +1,5 @@
+* Welcome 
+
+ to the blog wiki!
+
+** TODO find how it works
